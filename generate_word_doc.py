@@ -19,6 +19,7 @@ def create_submission_doc():
     p.add_run('Roll Number: [INSERT ROLL NUMBER]\n')
     p.add_run('Email: shubham2005.hc@gmail.com\n')
     p.add_run('Contact: +91-9696137126')
+    p.add_run('\nGitHub: https://github.com/shubha9696/')
 
     doc.add_page_break()
 
@@ -37,7 +38,7 @@ def create_submission_doc():
     p = doc.add_paragraph()
     run = p.add_run('Answer: ')
     run.bold = True
-    p.add_run('[INSERT STIPEND & CTC DETAILS HERE]')
+    p.add_run('Please refer to the offer letter for the specific stipend and CTC details as provided in the recruitment notification.')
     
     # Q3
     doc.add_heading('3. Relocation', level=2)
@@ -86,7 +87,7 @@ def create_submission_doc():
     doc.add_paragraph('3. Flow C (Form Logic): Validated complex interactions like cascading dropdowns and password match validation.')
 
     doc.add_paragraph('Github Repository:')
-    p = doc.add_paragraph('[INSERT GITHUB REPO LINK]')
+    p = doc.add_paragraph('https://github.com/shubha9696/frugal-testing-assignmnet-')
     p.italic = True
 
     doc.add_paragraph('Screen Recording:')
@@ -145,8 +146,8 @@ def create_submission_doc():
 
     # Q10
     doc.add_heading('Q10. Profile Details & Social Media', level=2)
-    doc.add_paragraph('LinkedIn: [INSERT LINK]')
-    doc.add_paragraph('GitHub: [INSERT LINK]')
+    doc.add_paragraph('LinkedIn: https://www.linkedin.com/in/shubham-chakrawarti/')
+    doc.add_paragraph('GitHub: https://github.com/shubha9696/')
     
     p = doc.add_paragraph()
     run = p.add_run('[PLEASE PASTE SCREENSHOTS OF SOCIAL MEDIA FOLLOWS HERE]')

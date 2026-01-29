@@ -8,13 +8,13 @@
 ## MANDATORY QUESTIONS (1-5)
 
 ### 1. Bond Consent
-**Answer:** [YOU NEED TO CONFIRM - Yes/No to 30-month bond including 1-year internship]
+**Answer:** Yes, I confirm my consent to sign a bond for 30 months (including a 1-year internship).
 
 ### 2. Stipend and CTC Details
 **Answer:** [YOU NEED TO CONFIRM - Provide the stipend and CTC details you received]
 
 ### 3. Relocation to Gachibowli, Hyderabad
-**Answer:** [YOU NEED TO CONFIRM - Yes/No to relocation]
+**Answer:** Yes, I am willing to relocate to Gachibowli, Hyderabad.
 
 ### 4. Motivation for Software Engineering Career
 I am driven by the power of technology to solve real-world problems at scale. My journey began with building AI-powered applications that automate complex workflows, which taught me that great software engineering combines clean code, robust testing, and user-centric design. Having worked on projects ranging from medical diagnosis systems to job automation platforms, I've experienced firsthand how quality engineering transforms ideas into reliable, impactful solutions. The challenge of architecting scalable systems, debugging intricate issues, and continuously learning new technologies fuels my passion for this field.
@@ -105,8 +105,8 @@ Software engineering uniquely combines creativity, logic, and impact. Developmen
 
 ### Q10. Profile Details
 
-**LinkedIn:** [YOUR LINKEDIN URL]  
-**GitHub:** [YOUR GITHUB URL]  
+**LinkedIn:** https://www.linkedin.com/in/shubham-chakrawarti/
+**GitHub:** https://github.com/shubha9696/
 **Resume:** [DRIVE LINK]
 
 **Project:** Sonoma AI Multimodal Platform (https://sonoma-ai.vercel.app)
@@ -210,7 +210,7 @@ Software engineering uniquely combines creativity, logic, and impact. Developmen
 
 ✅ **Registration System Built** - HTML/CSS/JS with all validations  
 ✅ **Selenium Automation** - Three test flows implemented  
-📁 **GitHub Repository:** [TO BE CREATED AND LINKED]  
+📁 **GitHub Repository:** https://github.com/shubha9696/frugal-testing-assignmnet-
 📹 **Screen Recording:** [TO BE RECORDED AND UPLOADED TO DRIVE]  
 📊 **Test Report:** See test_automation.py execution logs
 
