@@ -1,0 +1,9 @@
+extract_pdf.py
+extract_pdf_miner.py
+Assignment_Plan.md
+Final_Submission_Content.md
+test_screenshots/
+__pycache__/
+.vscode/
+~$*
+*.pdf
